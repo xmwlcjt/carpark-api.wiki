@@ -1,1 +1,7 @@
-Welcome to the carpark-api wiki!
+**所有接口的响应格式如下**:
+```json
+{ 
+  "code":0,//0表示成功，其他代表错误代码
+  "data":{}
+}
+```
