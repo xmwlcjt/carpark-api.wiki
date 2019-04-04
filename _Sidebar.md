@@ -17,4 +17,5 @@
     2. [获取停车券列表](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E5%81%9C%E8%BD%A6%E5%88%B8%E5%88%97%E8%A1%A8-usertickets)
     3. [解绑车辆](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E8%A7%A3%E7%BB%91%E8%BD%A6%E8%BE%86-carunbind)
     4. [账单列表](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E8%B4%A6%E5%8D%95%E5%88%97%E8%A1%A8-userbilllist)
+    5. [删除账单](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E5%88%A0%E9%99%A4%E8%B4%A6%E5%8D%95-userbilldelete)
 
