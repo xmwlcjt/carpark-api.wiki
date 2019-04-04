@@ -10,5 +10,5 @@
 
     5. [获取支付订单信息](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E8%8E%B7%E5%8F%96%E6%94%AF%E4%BB%98%E4%BF%A1%E6%81%AForderinfo)
 
-   6. [支付](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E6%94%AF%E4%BB%98orderpay)
+    6. [支付](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E6%94%AF%E4%BB%98orderpay)
 
