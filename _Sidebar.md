@@ -15,4 +15,5 @@
   * 我的
     1. [获取用户信息](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E8%8E%B7%E5%8F%96%E7%94%A8%E6%88%B7%E4%BF%A1%E6%81%AF)
     2. [获取停车券列表](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E5%81%9C%E8%BD%A6%E5%88%B8%E5%88%97%E8%A1%A8-usertickets)
+    3. [解绑车辆](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E8%A7%A3%E7%BB%91%E8%BD%A6%E8%BE%86-carunbind)
 
