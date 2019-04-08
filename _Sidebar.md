@@ -19,4 +19,5 @@
     9. [购买包月卡](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E8%B4%AD%E4%B9%B0%E5%8C%85%E6%9C%88%E5%8D%A1-vipbuy)
 
 * 商户端
+  1. [登陆](https://github.com/xmwlcjt/carpark-api/wiki/%E7%94%A8%E6%88%B7%E7%AB%AF%E6%8E%A5%E5%8F%A3#%E7%99%BB%E9%99%86userlogin)
 
